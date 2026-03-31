@@ -1,0 +1,6 @@
+[project]
+name = "power-runtime-estimator"
+version = "0.1.0"
+description = "Estimate experiment sample size, MDE, and runtime."
+requires-python = ">=3.11"
+
